@@ -35,5 +35,5 @@ With `AddPlayerEffects()`, you can add multiple modifiers or add other things, l
 AddPlayerEffects({Modifiers:[Investment, OtherModifier], Food:1000})
 ```
 This above code adds two modifiers and also gives the player more food.
-Full usage of `AddPlayerEffects()` is documented HERE //Add link pls
+Full usage of `AddPlayerEffects()` is documented [here](https://github.com/KitChaos-DreamscapeStudios/ClickerGame/wiki/AddPlayerEffects())
 Now you know how to make a new modifier! If the above tutorial doesn't work, please contact Kit, the person who wrote it.
